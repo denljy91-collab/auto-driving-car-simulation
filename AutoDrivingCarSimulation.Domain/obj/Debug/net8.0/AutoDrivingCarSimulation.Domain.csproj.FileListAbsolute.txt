@@ -1,0 +1,11 @@
+C:\Users\dennisleejianyang\source\repos\AutoDrivingCarSimulation\AutoDrivingCarSimulation.Domain\bin\Debug\net8.0\AutoDrivingCarSimulation.Domain.deps.json
+C:\Users\dennisleejianyang\source\repos\AutoDrivingCarSimulation\AutoDrivingCarSimulation.Domain\bin\Debug\net8.0\AutoDrivingCarSimulation.Domain.dll
+C:\Users\dennisleejianyang\source\repos\AutoDrivingCarSimulation\AutoDrivingCarSimulation.Domain\bin\Debug\net8.0\AutoDrivingCarSimulation.Domain.pdb
+C:\Users\dennisleejianyang\source\repos\AutoDrivingCarSimulation\AutoDrivingCarSimulation.Domain\obj\Debug\net8.0\AutoDrivingCarSimulation.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dennisleejianyang\source\repos\AutoDrivingCarSimulation\AutoDrivingCarSimulation.Domain\obj\Debug\net8.0\AutoDrivingCarSimulation.Domain.AssemblyInfoInputs.cache
+C:\Users\dennisleejianyang\source\repos\AutoDrivingCarSimulation\AutoDrivingCarSimulation.Domain\obj\Debug\net8.0\AutoDrivingCarSimulation.Domain.AssemblyInfo.cs
+C:\Users\dennisleejianyang\source\repos\AutoDrivingCarSimulation\AutoDrivingCarSimulation.Domain\obj\Debug\net8.0\AutoDrivingCarSimulation.Domain.csproj.CoreCompileInputs.cache
+C:\Users\dennisleejianyang\source\repos\AutoDrivingCarSimulation\AutoDrivingCarSimulation.Domain\obj\Debug\net8.0\AutoDrivingCarSimulation.Domain.dll
+C:\Users\dennisleejianyang\source\repos\AutoDrivingCarSimulation\AutoDrivingCarSimulation.Domain\obj\Debug\net8.0\refint\AutoDrivingCarSimulation.Domain.dll
+C:\Users\dennisleejianyang\source\repos\AutoDrivingCarSimulation\AutoDrivingCarSimulation.Domain\obj\Debug\net8.0\AutoDrivingCarSimulation.Domain.pdb
+C:\Users\dennisleejianyang\source\repos\AutoDrivingCarSimulation\AutoDrivingCarSimulation.Domain\obj\Debug\net8.0\ref\AutoDrivingCarSimulation.Domain.dll

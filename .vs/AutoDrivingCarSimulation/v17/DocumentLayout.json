@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.domain\\services\\fieldservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|solutionrelative:autodrivingcarsimulation.domain\\services\\fieldservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.domain\\interfaces\\ifieldservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|solutionrelative:autodrivingcarsimulation.domain\\interfaces\\ifieldservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE83ED8-066E-42EA-A574-F95814AE90BA}|AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.application\\simulationapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE83ED8-066E-42EA-A574-F95814AE90BA}|AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj|solutionrelative:autodrivingcarsimulation.application\\simulationapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE83ED8-066E-42EA-A574-F95814AE90BA}|AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.application\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE83ED8-066E-42EA-A574-F95814AE90BA}|AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj|solutionrelative:autodrivingcarsimulation.application\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE83ED8-066E-42EA-A574-F95814AE90BA}|AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.application\\services\\carsimulationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE83ED8-066E-42EA-A574-F95814AE90BA}|AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj|solutionrelative:autodrivingcarsimulation.application\\services\\carsimulationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE83ED8-066E-42EA-A574-F95814AE90BA}|AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.application\\interfaces\\icarsimulationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE83ED8-066E-42EA-A574-F95814AE90BA}|AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj|solutionrelative:autodrivingcarsimulation.application\\interfaces\\icarsimulationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE83ED8-066E-42EA-A574-F95814AE90BA}|AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.application\\autodrivingcarsimulation.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6DE83ED8-066E-42EA-A574-F95814AE90BA}|AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj|solutionrelative:autodrivingcarsimulation.application\\autodrivingcarsimulation.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.domain\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|solutionrelative:autodrivingcarsimulation.domain\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.domain\\models\\field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|solutionrelative:autodrivingcarsimulation.domain\\models\\field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.domain\\models\\enums\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|solutionrelative:autodrivingcarsimulation.domain\\models\\enums\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.domain\\models\\enums\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|solutionrelative:autodrivingcarsimulation.domain\\models\\enums\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.domain\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|solutionrelative:autodrivingcarsimulation.domain\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|c:\\users\\dennisleejianyang\\source\\repos\\autodrivingcarsimulation\\autodrivingcarsimulation.domain\\autodrivingcarsimulation.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7D2BA79E-0EF3-4B99-A84A-DDCB2D2A9D7A}|AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj|solutionrelative:autodrivingcarsimulation.domain\\autodrivingcarsimulation.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SimulationApp.cs",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Application\\SimulationApp.cs",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Application\\SimulationApp.cs",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Application\\SimulationApp.cs",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Application\\SimulationApp.cs",
+              "ViewState": "AQIAAAUAAACgmZmZmZkuwBcAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-25T19:09:36.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Application\\Program.cs",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Application\\Program.cs",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Application\\Program.cs",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Application\\Program.cs",
+              "ViewState": "AQIAAAcAAACAm5mZmRkWwAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T17:05:53.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICarSimulationService.cs",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Application\\Interfaces\\ICarSimulationService.cs",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Application\\Interfaces\\ICarSimulationService.cs",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Application\\Interfaces\\ICarSimulationService.cs",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Application\\Interfaces\\ICarSimulationService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-23T09:38:24.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Domain\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Models\\Car.cs",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Domain\\Models\\Car.cs",
+              "ViewState": "AQIAAFgAAAAALjMzM/MrwA4AAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T17:12:52.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IFieldService.cs",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Interfaces\\IFieldService.cs",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Domain\\Interfaces\\IFieldService.cs",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Interfaces\\IFieldService.cs",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Domain\\Interfaces\\IFieldService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-23T09:06:33.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FieldService.cs",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Services\\FieldService.cs",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Domain\\Services\\FieldService.cs",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Services\\FieldService.cs",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Domain\\Services\\FieldService.cs",
+              "ViewState": "AQIAACgAAAAANDMzM7MZwA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-23T05:56:55.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarSimulationService.cs",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Application\\Services\\CarSimulationService.cs",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Application\\Services\\CarSimulationService.cs",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Application\\Services\\CarSimulationService.cs",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Application\\Services\\CarSimulationService.cs",
+              "ViewState": "AQIAAAwAAACAo5mZmVkhwBgAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-23T05:37:30.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Field.cs",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Models\\Field.cs",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Domain\\Models\\Field.cs",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Models\\Field.cs",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Domain\\Models\\Field.cs",
+              "ViewState": "AQIAAAMAAACcZmZmZiYgwAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-23T06:00:57.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Direction.cs",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Models\\Enums\\Direction.cs",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Domain\\Models\\Enums\\Direction.cs",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Models\\Enums\\Direction.cs",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Domain\\Models\\Enums\\Direction.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-23T15:10:50.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AutoDrivingCarSimulation.Application",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Application\\AutoDrivingCarSimulation.Application.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-06-23T14:55:37.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Command.cs",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Models\\Enums\\Command.cs",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Domain\\Models\\Enums\\Command.cs",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Models\\Enums\\Command.cs",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Domain\\Models\\Enums\\Command.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-23T15:12:16.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Extensions.cs",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Extensions.cs",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Domain\\Extensions.cs",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\Extensions.cs",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Domain\\Extensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T14:05:11.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AutoDrivingCarSimulation.Domain",
+              "DocumentMoniker": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj",
+              "RelativeDocumentMoniker": "AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj",
+              "ToolTip": "C:\\Users\\dennisleejianyang\\source\\repos\\AutoDrivingCarSimulation\\AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj",
+              "RelativeToolTip": "AutoDrivingCarSimulation.Domain\\AutoDrivingCarSimulation.Domain.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-06-22T17:11:55.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

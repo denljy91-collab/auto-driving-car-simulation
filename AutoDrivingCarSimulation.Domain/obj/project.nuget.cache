@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "oJsnw+w1mEA=",
+  "success": true,
+  "projectFilePath": "/Users/dennisleejianyang/Documents/AutoDrivingCarSimulation/AutoDrivingCarSimulation.Domain/AutoDrivingCarSimulation.Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/dennisleejianyang/.nuget/packages/microsoft.netcore.app.ref/8.0.27/microsoft.netcore.app.ref.8.0.27.nupkg.sha512",
+    "/Users/dennisleejianyang/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.27/microsoft.aspnetcore.app.ref.8.0.27.nupkg.sha512"
+  ],
+  "logs": []
+}
